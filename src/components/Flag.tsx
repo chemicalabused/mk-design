@@ -1,7 +1,7 @@
 import { useId } from 'react'
 import type { Country } from '../content/site'
 
-export type FlagCode = Country | 'gb' | 'ua'
+export type FlagCode = Country | 'gb' | 'de'
 
 // Round flag for the language switcher and project locations. Inline SVG
 // rather than emoji: Windows renders flag emoji as plain letters. The thin
@@ -16,10 +16,11 @@ export function Flag({ code, className = 'size-5' }: { code: FlagCode; className
           <rect y="1" width="2" height="1" fill="#dc143c" />
         </svg>
       )}
-      {code === 'ua' && (
-        <svg viewBox="0 0 2 2" className="block size-full">
-          <rect width="2" height="1" fill="#0057b7" />
-          <rect y="1" width="2" height="1" fill="#ffd700" />
+      {code === 'de' && (
+        <svg viewBox="0 0 3 3" className="block size-full">
+          <rect width="3" height="1" fill="#000" />
+          <rect y="1" width="3" height="1" fill="#dd0000" />
+          <rect y="2" width="3" height="1" fill="#ffce00" />
         </svg>
       )}
       {/* Civil flag of Spain (red-yellow-red, 1:2:1): the coat of arms would

@@ -107,3 +107,12 @@ Logo, nazwa firmy i dane rejestrowe (NIP, jeśli ma być), linki sekcji, Faceboo
 - Linki do Instagrama i innych social (Facebook: facebook.com/mdesignhouse.eu).
 - Lepsze zdjęcia zbudowanych realizacji (obecne to zdjęcia z telefonu, 100–400 KB, screeny z Booking.com).
 - Logo w wektorze: jest `.cdr`, potrzebny SVG (CorelDRAW nie otworzę, trzeba wyeksportować).
+
+## Decyzje klienta 2026-12-14
+
+1. Pierwsza szóstka w siatce: dom z garażem dwustanowiskowym, dom parterowy z kamieniem i drewnem, dom parterowy otwarty na ogród, rezydencja w Skrzypcu, kawalerka 35 m², mieszkanie z dwiema sypialniami. Dalej dotychczasowa kolejność.
+2. Dom parterowy z kamieniem i drewnem: dwa pierwsze zdjęcia usunięte, dotychczasowe trzecie jest pierwszym i okładką.
+3. Park w Białej Cerkwi i pałac w Kachanówce bez plakietki z krajem; podpis sekcji realizacji wymienia tylko Polskę i Hiszpanię.
+4. Język niemiecki zamiast ukraińskiego.
+5. Nowy numer telefonu i WhatsApp: +48 791 227 432.
+6. Reszta bez zmian.
