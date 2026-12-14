@@ -42,7 +42,8 @@ export const hero = {
 
 export type Category = 'domy' | 'wnętrza' | 'inwestycje' | 'ogrody'
 // Where the project is; shown as a flag and name on its card (`country.*` keys).
-export type Country = 'pl' | 'es' | 'ua'
+// Optional: a project without one gets no country label.
+export type Country = 'pl' | 'es'
 
 export const categories: { id: Category | 'wszystkie'; key: string }[] = [
   { id: 'wszystkie', key: 'projects.all' },
@@ -70,7 +71,7 @@ export interface ProjectVideo {
 export interface Project {
   id: string
   title: string
-  country: Country
+  country?: Country
   place?: string
   year?: string
   category: Category
@@ -281,7 +282,6 @@ export const projects: Project[] = [
   {
     id: 'park-biala-cerkiew',
     title: 'Park miejski w Białej Cerkwi',
-    country: 'ua',
     place: 'Biała Cerkiew',
     category: 'ogrody',
     kind: 'Projekt przestrzeni publicznej',
@@ -536,7 +536,6 @@ export const projects: Project[] = [
   {
     id: 'palac-kachanowka',
     title: 'Pałac w Kachanówce',
-    country: 'ua',
     place: 'Kachanówka',
     category: 'inwestycje',
     kind: 'Koncepcja rezydencjonalna',

@@ -171,7 +171,7 @@ export function Projects() {
                         setActive(p)
                       }}
                       className="group block w-full text-left"
-                      aria-label={`${p.title}, ${[p.place, t(`country.${p.country}`)].filter(Boolean).join(', ')}, ${t('projects.openGallery')}`}
+                      aria-label={[p.title, p.place, p.country && t(`country.${p.country}`), t('projects.openGallery')].filter(Boolean).join(', ')}
                     >
                       <div className="relative isolate aspect-[4/3] overflow-hidden rounded-media bg-plaster">
                         {p.videos?.length ? (
@@ -191,16 +191,18 @@ export function Projects() {
                           {t('projects.open')}
                           <svg viewBox="0 0 20 20" fill="none" className="size-4" stroke="currentColor" strokeWidth="1.5"><path d="M3.5 10h12m-5-5 5 5-5 5" /></svg>
                         </span>
-                        {/* Country label: same corner on every card, so it can be
+                        {/* Country label (if any): same corner on every card, so it can be
                             scanned down the grid. Above the cover video (z-10).
                             The card's aria-label already names the country. */}
-                        <span
-                          className="pointer-events-none absolute left-3 top-3 z-10 inline-flex items-center gap-1.5 rounded-full bg-plaster/90 py-1 pl-1 pr-2.5 text-xs font-medium text-ink shadow-sm sm:left-4 sm:top-4"
-                          aria-hidden="true"
-                        >
-                          <Flag code={p.country} className="size-4" />
-                          {t(`country.${p.country}`)}
-                        </span>
+                        {p.country && (
+                          <span
+                            className="pointer-events-none absolute left-3 top-3 z-10 inline-flex items-center gap-1.5 rounded-full bg-plaster/90 py-1 pl-1 pr-2.5 text-xs font-medium text-ink shadow-sm sm:left-4 sm:top-4"
+                            aria-hidden="true"
+                          >
+                            <Flag code={p.country} className="size-4" />
+                            {t(`country.${p.country}`)}
+                          </span>
+                        )}
                       </div>
                       <h3 className="heading-sm mt-4 max-w-[28ch] underline decoration-transparent underline-offset-[5px] transition-colors duration-300 group-hover:decoration-graphite/60">{p.title}</h3>
                       <p className="mt-1.5 text-sm text-slate">
@@ -304,7 +306,7 @@ function Lightbox({ project, onClose }: { project: Project | null; onClose: (ret
             <div>
               <h3 className="heading-md">{project.title}</h3>
               <p className="mt-1 text-sm text-slate">
-                {[project.kind, [project.place, t(`country.${project.country}`)].filter(Boolean).join(', '), project.year, project.area].filter(Boolean).join(' · ')}
+                {[project.kind, [project.place, project.country && t(`country.${project.country}`)].filter(Boolean).join(', '), project.year, project.area].filter(Boolean).join(' · ')}
               </p>
               <p className="mt-1 text-xs tracking-wide text-brass">{project.status}</p>
             </div>

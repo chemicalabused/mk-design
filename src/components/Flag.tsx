@@ -1,7 +1,7 @@
 import { useId } from 'react'
 import type { Country } from '../content/site'
 
-export type FlagCode = Country | 'gb'
+export type FlagCode = Country | 'gb' | 'ua'
 
 // Round flag for the language switcher and project locations. Inline SVG
 // rather than emoji: Windows renders flag emoji as plain letters. The thin
