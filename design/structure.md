@@ -8,7 +8,7 @@ Stan: propozycja z 2026-09-22, na podstawie analizy `design/reference/` (szablon
 - Zakres: domy jednorodzinne, inwestycje wielorodzinne i szeregowe, wnętrza mieszkań i lokali, ogrody i krajobraz, obiekty przemysłowe.
 - **Projektuje i buduje.** Własna firma wykonawcza PETROBUD INWESTPROJEKT (projekt, budowa pod klucz, nadzór autorski, realizacje 2015–2022). To jest główny wyróżnik, którego szablon w ogóle nie pokazuje.
 - Zasięg: Polska (Nysa, Głuchołazy, Prudnik, Wrocław, Paczków), Hiszpania (Altea, Torrevieja), Ukraina.
-- Kontakt z Facebooka: +48 797 699 951, mdesignhouse.biuro@gmail.com. W portfolio PDF inne dane: mikulapetro@gmail.com, +48 538 999 830. **Do ustalenia, które są aktualne.**
+- Kontakt z Facebooka: +48 791 227 432 (od 2026-12-14; wcześniej +48 797 699 951), mdesignhouse.biuro@gmail.com. W portfolio PDF inne dane: mikulapetro@gmail.com, +48 538 999 830. **Do ustalenia, które są aktualne.**
 - Ton: „Tworzymy architekturę, która inspiruje”, bezpłatna konsultacja, indywidualne podejście, współpraca z producentami z PL/IT/BE/DE.
 
 ## 2. Ocena szablonu z Claude Design
@@ -92,7 +92,7 @@ Logo, nazwa firmy i dane rejestrowe (NIP, jeśli ma być), linki sekcji, Faceboo
 ## 5. Decyzje (ustalone 2026-09-22)
 
 1. **Nazwa marki**: wszędzie „M Design House”. Nie używać „M Design Home” ani „Mikula-Design”.
-2. **Dane kontaktowe**: +48 797 699 951, mdesignhouse.biuro@gmail.com. WhatsApp na ten sam numer. Adres biura w Nysie, NIP i nazwa firmy oraz Instagram/inne social: do uzupełnienia (patrz sekcja 6).
+2. **Dane kontaktowe**: +48 791 227 432 (od 2026-12-14; wcześniej +48 797 699 951), mdesignhouse.biuro@gmail.com. WhatsApp na ten sam numer. Adres biura w Nysie, NIP i nazwa firmy oraz Instagram/inne social: do uzupełnienia (patrz sekcja 6).
 3. **Projekty z Ukrainy**: pokazać jako „wcześniejsze prace” w osobnym, mniejszym bloku w sekcji Pracownia (1–2 rendery), nie w siatce realizacji.
 4. **Grafiki AI**: podrasowane przez AI wersje starych renderów wchodzą; KOMPLEKS_MIESZK (w całości wygenerowany) nie wchodzi do portfolio.
 5. **Petrobud**: nazwa nie pojawia się na stronie. Budowa pod klucz i nadzór są prezentowane jako usługa M Design House („własny zespół wykonawczy”).

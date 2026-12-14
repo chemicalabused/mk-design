@@ -6,9 +6,9 @@
 export const brand = {
   name: 'M Design House',
   tagline: 'Pracownia architektoniczna z Nysy',
-  phone: '+48 797 699 951',
-  phoneHref: 'tel:+48797699951',
-  whatsapp: 'https://wa.me/48797699951',
+  phone: '+48 791 227 432',
+  phoneHref: 'tel:+48791227432',
+  whatsapp: 'https://wa.me/48791227432',
   email: 'mdesignhouse.biuro@gmail.com',
   facebook: 'https://www.facebook.com/mdesignhouse.eu',
   // TODO: uzupełnić po otrzymaniu od klienta
